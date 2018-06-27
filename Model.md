@@ -4,5 +4,18 @@ The core of the BiGe-Onto system is a domain ontology, also named BiGe-Onto, for
 
 BiGe-Onto has been designed as a reference ontology to semantically describe and guide the integration of OBIS and GBIF datasets. The BiGe-Onto development follows best practices for ontology building such as reusing existing concepts of well-known ontologies and guidelines from SABiO based on the main concepts of [OntoUML](https://github.com/nemo-ufes/ontouml-lightweight-editor). The formal ontology of BiGe-Onto defines OntoUML constructors by reusing classes and properties from DwC for focusing on occurrences and their surroundings, [FOAF](http://xmlns.com/foaf/spec/) for representing person, groups, organizations, [VoID](https://www.w3.org/TR/void/) for interlinking datasets, [Dublin Core](http://dublincore.org/documents/dcmi-terms/) for locations and metadata, Basic Geo Vocabulary [(WGS84 lat/long)](https://www.w3.org/2003/01/geo/) for information about spatially-located things and [ENVO](https://github.com/EnvironmentOntology/envo) for precisely describing environmental entities.
 
-#Main Classes
-The main classes, as shown in  previous Figure, are those from DwC: **dwc:Occurrence**, **dwc:Event**, **dwc:Taxon** and **dwc:Organism** previously detailed. Our ontology also reuses **foaf:Person**, **dcterms:Location** and  **void:Dataset**. Moreover, the following more specific classes, which are imported from ENVO Ontology, provide a more granular way of referring to environments in **bige-onto:Environment** 
+# Main Classes
+The main classes, as shown in  previous Figure, are those from DwC: **dwc:Occurrence**, **dwc:Event**, **dwc:Taxon** and **dwc:Organism** previously detailed. Our ontology also reuses **foaf:Person**, **dcterms:Location** and  **void:Dataset**. Moreover, the following more specific classes, which are imported from ENVO Ontology, provide a more granular way of referring to environments in **bige-onto:Environment**
+
+* **biome** (envo:ENVO_00000428): models an ecosystem to which resident ecological communities have developed adaptations, 
+
+* **environmental material** (envo:ENVO_00010483)}: describes portions of environmental materials that are a fiat object which forms the medium or part of the medium of an environmental system,
+
+* **environmental feature** (envo:ENVO_00002297)}: for material entities which determine an environmental system.
+
+Other entities in this ontology are \textbf{bige-onto:Region} for describing an area of the ocean delimited by a latitude and longitude and thus being  completely characterized from environmental point of views, and \textbf{bige-onto:BioEvent} for specializing events associated to Biodiversity and Biogeography.
+
+
+BiGe-Onto also defines and reuses a number of properties, not depicted at all in Figure.  
+Since BiGe-Onto mainly describes occurrences, which are dependent on other concepts to exist, some of the following most important properties are defined linking such occurrences to others providing a more precise semantics:
+ 
