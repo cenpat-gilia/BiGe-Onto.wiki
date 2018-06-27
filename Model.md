@@ -26,4 +26,10 @@ Since BiGe-Onto mainly describes occurrences, which are dependent on other conce
 * **dwciri:recordedBy**: this property provides information about persons, who have recorded an occurrence. It is also reused from the DwC URI namespace and enables non-literal ranges for its analoguos with DwC, **dwc:recordedBy**.
 
 * **bige-onto:memberOf**: for identifying  RDF datasets where the records belong to.
+
+More properties such as **dwc:genus**, **geo:lat**, **foaf:name** and **void:sparqlEndpoint**, among others, are also reused from the vocabularies specified above.
+In this way, BiGe-Onto focuses on most of the scientific and technical vocabulary required to achieve a semantic understanding of the most commonly used terms in Biogeography and Biodiversity. 
+
+Following best practices for publishing ontologies, our ontology is available [here](https://github.com/cenpat-gilia/BiGe-Onto/blob/master/ontology/bige-onto.owl) and the documentation can be consulted in the following [link](http://crowd.fi.uncoma.edu.ar/cenpat-gilia/bigeonto/). 
+
  
