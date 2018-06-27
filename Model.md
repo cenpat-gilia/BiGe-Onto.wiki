@@ -11,11 +11,19 @@ The main classes, as shown in  previous Figure, are those from DwC: **dwc:Occurr
 
 * **environmental material** (envo:ENVO_00010483)}: describes portions of environmental materials that are a fiat object which forms the medium or part of the medium of an environmental system,
 
-* **environmental feature** (envo:ENVO_00002297)}: for material entities which determine an environmental system.
+* **environmental feature** (envo:ENVO_00002297): for material entities which determine an environmental system.
 
-Other entities in this ontology are \textbf{bige-onto:Region} for describing an area of the ocean delimited by a latitude and longitude and thus being  completely characterized from environmental point of views, and \textbf{bige-onto:BioEvent} for specializing events associated to Biodiversity and Biogeography.
+Other entities in this ontology are **bige-onto:Region** for describing an area of the ocean delimited by a latitude and longitude and thus being  completely characterized from environmental point of views, and **bige-onto:BioEvent** for specializing events associated to Biodiversity and Biogeography.
 
 
 BiGe-Onto also defines and reuses a number of properties, not depicted at all in Figure.  
 Since BiGe-Onto mainly describes occurrences, which are dependent on other concepts to exist, some of the following most important properties are defined linking such occurrences to others providing a more precise semantics:
+
+* **bige-onto:associated**: each occurrence is described based on an existence of an organism. Such organism is related to a taxon by means of **bige-onto:belongsTo**.
+
+* **bige-onto:has_event**: occurrences occur  during an event at a location (**bige-onto:has_location**), which is also caracterised (**bige-onto:caracterizes**) by a specific environment. In addition, biome, material and feature describe environments through **byBiome**, **byMaterial** and **byFeature**, respectively.
+
+* **dwciri:recordedBy**: this property provides information about persons, who have recorded an occurrence. It is also reused from the DwC URI namespace and enables non-literal ranges for its analoguos with DwC, **dwc:recordedBy**.
+
+* **bige-onto:memberOf**: for identifying  RDF datasets where the records belong to.
  
